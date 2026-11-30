@@ -1,0 +1,6 @@
+{
+  "name": "Chop House GH",
+  "description": "Good food. Good Mood. Online ordering and digital menu for Chop House GH at 44 Kofi Annan Street, Airport Residential Area, Accra.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
